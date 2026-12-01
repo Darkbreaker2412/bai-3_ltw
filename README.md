@@ -10,12 +10,17 @@ backend/    ASP.NET Core Web API + EF Core (SQLite) + JWT
 .NET SDK 8 trở lên, Node.js 18 trở lên
 
 ## Chạy backend
+```bash
 cd backend/HotelBooking.Api
 dotnet run
-
+```
 API chạy tại http://localhost:5080 – Swagger: http://localhost:5080/swagger
-Database SQLite (hotelbooking.db) và tài khoản admin được tạo tự động ở lần chạy đầu.
-Tài khoản admin mặc định: admin@stayeasy.vn / Admin@123
+
+Database SQLite (`hotelbooking.db`) và tài khoản admin được tạo tự động ở lần chạy đầu.
+
+Tài khoản admin mặc định: `admin@stayeasy.vn` / `Admin@123`
+
+> Chạy backend và frontend ở hai cửa sổ terminal riêng.
 
 ## Chạy frontend
 ```bash
